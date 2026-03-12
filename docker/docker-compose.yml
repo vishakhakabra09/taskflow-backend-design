@@ -1,0 +1,13 @@
+# PostgreSQL Docker Setup
+
+##This project demonstrates how to run PostgreSQL using Docker.
+
+## Files
+
+#- Dockerfile
+#- docker-compose.yml
+#- init.sql
+
+## Run Project
+
+## Connect Database
